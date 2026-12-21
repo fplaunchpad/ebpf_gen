@@ -4,8 +4,9 @@
    to produce: a `.kir` file, the eBPF bytecode (hex), and the EXPECTED
    result (the reference evaluator Ebpf_Dsl.run, truncated to u32 like the
    kernel's BPF_PROG_TEST_RUN retval). It writes a manifest the kernel-side
-   harness uses to check that each program (a) certifies (via irc), (b) loads,
-   and (c) actually computes the predicted value. *)
+   harness uses to check that each program (a) loads and (b) actually computes
+   the predicted value. (Step "certifies via irc" was archived with the certifier
+   on branch keel-v1-archive; the .kir file is still written as a readable listing.) *)
 
 module D = Ebpf_Dsl
 module L = Ebpf_Lower

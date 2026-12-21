@@ -1,5 +1,7 @@
 # How to test / reproduce what exists so far
 
+> **Keel v2 (2026-12-21):** the proof-certificate modules (Formula, Proof, Annot, CertCheck, CertClaim), the irc certifier, .kir/.kcert and ir/SPEC.md are archived on branch `keel-v1-archive`; module counts and certifier steps below describe v1. The v1 straight-line core verifies as 11 modules (`make verify`); the v2 core is `Keel.*` (`make verify2`). See V2.md.
+
 Everything runs inside the multipass VMs. Two VMs are used:
 - **`test-clone`** (Ubuntu 24.04, kernel 6.8) — has the F* toolchain
   (F* 2026.03.24 + Z3 4.13.3 via opam) and the OCaml/dune extraction stack.
