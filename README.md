@@ -1,5 +1,7 @@
 # Proof-Carrying eBPF
 
+> **Keel v2 (2026-12-21):** the proof-certificate modules (Formula, Proof, Annot, CertCheck, CertClaim), the irc certifier, .kir/.kcert and ir/SPEC.md are archived on branch `keel-v1-archive`; module counts and certifier steps below describe v1. The v1 straight-line core verifies as 11 modules (`make verify`); the v2 core is `Keel.*` (`make verify2`). See V2.md.
+
 **A frontend-agnostic, refinement-typed intermediate representation for
 correct-by-construction eBPF, with proof certificates checked by a small,
 formally verified kernel checker.**

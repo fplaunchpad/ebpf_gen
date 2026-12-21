@@ -1,0 +1,4 @@
+(executables
+ (names keelgen randgen)
+ (flags (:standard -w -a))
+ (libraries fstar.lib zarith stdint))

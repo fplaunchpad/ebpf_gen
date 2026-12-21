@@ -1,9 +1,0 @@
-.keel 0
-.mode kernel
-.prog
-  mov64 r0, 100
-  mov64 r2, 50
-  add64 r0, r2
-  mov64 r2, 3
-  div64 r0, r2
-  exit
